@@ -1,5 +1,14 @@
 [
   {
+    "id": "69409391dcca332b",
+    "source": "BleepingComputer",
+    "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+    "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1200&q=80",
+    "published_at": "2026-12-19T15:26:32+00:00",
+    "en_text": "🛡️ 𝐅𝐚𝐤𝐞 𝐟𝐢𝐱𝐞𝐬 𝐢𝐧 𝐎𝐩𝐞𝐧𝐀𝐈 𝐂𝐨𝐝𝐞𝐱, 𝐂𝐥𝐚𝐮𝐝𝐞 𝐂𝐨𝐝𝐞 𝐆𝐢𝐭𝐇𝐮𝐛 𝐈𝐬𝐬𝐮𝐞𝐬 𝐩𝐮𝐬𝐡 𝐦𝐚𝐥𝐰𝐚𝐫𝐞\n\n📌 What happened: Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware.\n\n💡 Why it matters: Most infections start with something boring: a fake update, a cracked tool, or an attachment that looked routine.\n\n✅ Quick tip: Keep endpoint protection updated and don't ignore its alerts, even the ones that look minor.\n\n🔗 Source: BleepingComputer — https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/\n\n#CyberSecurity #InfoSec #ThreatIntel #DataProtection #TechNews\n\n— Sultan Ayed, Cybersecurity Trainer",
+    "ar_text": "🛡️ Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware\n\n📌 وش اللي صار: Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware.\n\n💡 ليش هذا مهم: أغلب الإصابات تبدأ بشي عادي جدًا: تحديث مزيف، برنامج مقرصن، أو مرفق يبدو روتيني.\n\n✅ نصيحة سريعة: خلّي برنامج الحماية محدث دايم، وما تتجاهل تنبيهاته حتى لو شكلها بسيطة.\n\n🔗 المصدر: BleepingComputer — https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/\n\n#‏الأمن_السيبراني #‏حماية_البيانات #‏تهديدات_سيبرانية #‏تقنية\n\n— سلطان عايد، مدرّب أمن سيبراني"
+  },
+  {
     "id": "685ebd8607c23003",
     "source": "BleepingComputer",
     "link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
@@ -1789,14 +1798,5 @@
     "published_at": "2026-12-03T18:23:43+00:00",
     "en_text": "🛡️ 𝐂𝐫𝐢𝐭𝐢𝐜𝐚𝐥 𝟐𝟏-𝐘𝐞𝐚𝐫-𝐎𝐥𝐝 𝐋𝐢𝐧𝐮𝐱 𝐊𝐞𝐫𝐧𝐞𝐥 𝐅𝐥𝐚𝐰 𝐋𝐞𝐭𝐬 𝐀𝐭𝐭𝐚𝐜𝐤𝐞𝐫𝐬 𝐁𝐲𝐩𝐚𝐬𝐬 𝐅𝐢𝐫𝐞𝐰𝐚𝐥𝐥𝐬 𝐰𝐢𝐭𝐡 𝐂𝐫𝐚𝐟𝐭𝐞𝐝 𝐈𝐏𝐯𝟔 𝐏𝐚𝐜𝐤𝐞𝐭𝐬\n\n📌 What happened: A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block.\n\n💡 Why it matters: Patching isn't a one-time task; it's a race against whoever reads the same advisory you just did.\n\n✅ Quick tip: If you can't patch immediately, isolate the affected system from the network until you can.\n\n🔗 Source: The Hacker News — https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html\n\n#CyberSecurity #InfoSec #ThreatIntel #DataProtection #TechNews\n\n— Sultan Ayed, Cybersecurity Trainer",
     "ar_text": "🛡️ Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets\n\n📌 وش اللي صار: A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block.\n\n💡 ليش هذا مهم: التحديث الأمني مو مهمة تسويها مرة وخلاص، هو سباق بينك وبين أي شخص ثاني قرأ نفس التنبيه.\n\n✅ نصيحة سريعة: إذا ما قدرت تحدّث فورًا، اعزل النظام المتأثر عن الشبكة لين يجهز التحديث.\n\n🔗 المصدر: The Hacker News — https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html\n\n#‏الأمن_السيبراني #‏حماية_البيانات #‏تهديدات_سيبرانية #‏تقنية\n\n— سلطان عايد، مدرّب أمن سيبراني"
-  },
-  {
-    "id": "b49b0e0e128c415a",
-    "source": "The Hacker News",
-    "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhtVfNUl91zB3QEu8A2vK-bLtDmIVSYtumiIGKH2HmMY4albxVGbd4rOYpZ7BTpFHpIylel6YUHN-DcSLJlrLD9a6_LdKPm6qYZ-FbMAGLHJcbeAGli2vE3apXn1xIh5FGtWWyTdNLL3sHLWRsUGnNmykfNnH4mQW2MYJ0DD3PUKBLySs4SugiNAGUBKBX/s1600/threatsday-dec.jpg",
-    "published_at": "2026-12-03T17:45:35+00:00",
-    "en_text": "🛡️ 𝐓𝐡𝐫𝐞𝐚𝐭𝐬𝐃𝐚𝐲: 𝐀𝐈 𝐀𝐭𝐭𝐚𝐜𝐤𝐬 𝐇𝐢𝐭 𝟏𝟎𝟎+ 𝐅𝐢𝐫𝐦𝐬, 𝐆𝐏𝐔 𝐑𝐨𝐨𝐭 𝐄𝐱𝐩𝐥𝐨𝐢𝐭, 𝐇𝐚𝐜𝐤𝐞𝐫𝐬 𝐇𝐚𝐜𝐤 𝐇𝐚𝐜𝐤𝐞𝐫𝐬 + 𝟏𝟕 𝐌𝐨𝐫𝐞 𝐒𝐭𝐨𝐫𝐢𝐞𝐬\n\n📌 What happened: It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it.\n\n💡 Why it matters: A vulnerability report isn't the scary part — the scary part is how fast attackers weaponize it after it becomes public.\n\n✅ Quick tip: Prioritize patching by exposure, not just severity score — an internet-facing system with a medium CVE can matter more than an internal high one.\n\n🔗 Source: The Hacker News — https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html\n\n#CyberSecurity #InfoSec #ThreatIntel #DataProtection #TechNews\n\n— Sultan Ayed, Cybersecurity Trainer",
-    "ar_text": "🛡️ ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories\n\n📌 وش اللي صار: It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it.\n\n💡 ليش هذا مهم: الإعلان عن ثغرة مو الجزء المخيف، المخيف هو سرعة استغلالها من المهاجمين بعد ما تصير معروفة للعموم.\n\n✅ نصيحة سريعة: رتّب أولويات التحديث حسب مدى التعرض للإنترنت، مو بس درجة الخطورة — نظام مكشوف بثغرة متوسطة قد يكون أهم من نظام داخلي بثغرة عالية.\n\n🔗 المصدر: The Hacker News — https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html\n\n#‏الأمن_السيبراني #‏حماية_البيانات #‏تهديدات_سيبرانية #‏تقنية\n\n— سلطان عايد، مدرّب أمن سيبراني"
   }
 ]
