@@ -1,5 +1,14 @@
 [
   {
+    "id": "385c9023f23c67bb",
+    "source": "SecurityWeek",
+    "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+    "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1200&q=80",
+    "published_at": "2026-12-20T11:00:00+00:00",
+    "en_text": "🛡️ 𝐌𝐢𝐭𝐞𝐥 𝐃𝐞𝐭𝐚𝐢𝐥𝐬 𝐄𝐢𝐠𝐡𝐭 𝐄𝐱𝐩𝐥𝐨𝐢𝐭𝐞𝐝 𝐌𝐢𝐂𝐨𝐥𝐥𝐚𝐛 𝐅𝐥𝐚𝐰𝐬 𝐚𝐬 𝐂𝐈𝐒𝐀 𝐒𝐨𝐮𝐧𝐝𝐬 𝐀𝐥𝐚𝐫𝐦\n\n📌 What happened: CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days.\n\n💡 Why it matters: Patching isn't a one-time task; it's a race against whoever reads the same advisory you just did.\n\n✅ Quick tip: If you can't patch immediately, isolate the affected system from the network until you can.\n\n🔗 Source: SecurityWeek — https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/\n\n#CyberSecurity #InfoSec #ThreatIntel #DataProtection #TechNews\n\n— Sultan Ayed, Cybersecurity Trainer",
+    "ar_text": "🛡️ Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm\n\n📌 وش اللي صار: CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days.\n\n💡 ليش هذا مهم: التحديث الأمني مو مهمة تسويها مرة وخلاص، هو سباق بينك وبين أي شخص ثاني قرأ نفس التنبيه.\n\n✅ نصيحة سريعة: إذا ما قدرت تحدّث فورًا، اعزل النظام المتأثر عن الشبكة لين يجهز التحديث.\n\n🔗 المصدر: SecurityWeek — https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/\n\n#‏الأمن_السيبراني #‏حماية_البيانات #‏تهديدات_سيبرانية #‏تقنية\n\n— سلطان عايد، مدرّب أمن سيبراني"
+  },
+  {
     "id": "69409391dcca332b",
     "source": "BleepingComputer",
     "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
@@ -1789,14 +1798,5 @@
     "published_at": "2026-12-03T19:21:39+00:00",
     "en_text": "🛡️ 𝐂𝐫𝐢𝐭𝐢𝐜𝐚𝐥 𝟐𝟏-𝐲𝐞𝐚𝐫-𝐨𝐥𝐝 𝐋𝐢𝐧𝐮𝐱 𝐟𝐥𝐚𝐰 𝐥𝐞𝐭𝐬 𝐡𝐚𝐜𝐤𝐞𝐫𝐬 𝐛𝐲𝐩𝐚𝐬𝐬 𝐟𝐢𝐫𝐞𝐰𝐚𝐥𝐥 𝐫𝐮𝐥𝐞𝐬\n\n📌 What happened: A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets.\n\n💡 Why it matters: Patching isn't a one-time task; it's a race against whoever reads the same advisory you just did.\n\n✅ Quick tip: If you can't patch immediately, isolate the affected system from the network until you can.\n\n🔗 Source: BleepingComputer — https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/\n\n#CyberSecurity #InfoSec #ThreatIntel #DataProtection #TechNews\n\n— Sultan Ayed, Cybersecurity Trainer",
     "ar_text": "🛡️ Critical 21-year-old Linux flaw lets hackers bypass firewall rules\n\n📌 وش اللي صار: A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets.\n\n💡 ليش هذا مهم: التحديث الأمني مو مهمة تسويها مرة وخلاص، هو سباق بينك وبين أي شخص ثاني قرأ نفس التنبيه.\n\n✅ نصيحة سريعة: إذا ما قدرت تحدّث فورًا، اعزل النظام المتأثر عن الشبكة لين يجهز التحديث.\n\n🔗 المصدر: BleepingComputer — https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/\n\n#‏الأمن_السيبراني #‏حماية_البيانات #‏تهديدات_سيبرانية #‏تقنية\n\n— سلطان عايد، مدرّب أمن سيبراني"
-  },
-  {
-    "id": "dcfb10888b4cb3bf",
-    "source": "The Hacker News",
-    "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhyzkqit10wnjIYN9r2jj3RvuNP8d3isRXMgr9nPD-ZHV4W_5vCTzlNQkaQsAhR06lHw_YlmKeO0KqY0oGn7DHRFMRo-6CHfN5W__7a-SvOr-c5lvNoRphlpAEyIgqcy3Ba29CZbhwMa5KtaMEDqhd0KmKqb_yITC88XTz5cXPoA8c-l07zKmZ1HXw2_ds/s1600/linux-hack.jpg",
-    "published_at": "2026-12-03T18:23:43+00:00",
-    "en_text": "🛡️ 𝐂𝐫𝐢𝐭𝐢𝐜𝐚𝐥 𝟐𝟏-𝐘𝐞𝐚𝐫-𝐎𝐥𝐝 𝐋𝐢𝐧𝐮𝐱 𝐊𝐞𝐫𝐧𝐞𝐥 𝐅𝐥𝐚𝐰 𝐋𝐞𝐭𝐬 𝐀𝐭𝐭𝐚𝐜𝐤𝐞𝐫𝐬 𝐁𝐲𝐩𝐚𝐬𝐬 𝐅𝐢𝐫𝐞𝐰𝐚𝐥𝐥𝐬 𝐰𝐢𝐭𝐡 𝐂𝐫𝐚𝐟𝐭𝐞𝐝 𝐈𝐏𝐯𝟔 𝐏𝐚𝐜𝐤𝐞𝐭𝐬\n\n📌 What happened: A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block.\n\n💡 Why it matters: Patching isn't a one-time task; it's a race against whoever reads the same advisory you just did.\n\n✅ Quick tip: If you can't patch immediately, isolate the affected system from the network until you can.\n\n🔗 Source: The Hacker News — https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html\n\n#CyberSecurity #InfoSec #ThreatIntel #DataProtection #TechNews\n\n— Sultan Ayed, Cybersecurity Trainer",
-    "ar_text": "🛡️ Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets\n\n📌 وش اللي صار: A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block.\n\n💡 ليش هذا مهم: التحديث الأمني مو مهمة تسويها مرة وخلاص، هو سباق بينك وبين أي شخص ثاني قرأ نفس التنبيه.\n\n✅ نصيحة سريعة: إذا ما قدرت تحدّث فورًا، اعزل النظام المتأثر عن الشبكة لين يجهز التحديث.\n\n🔗 المصدر: The Hacker News — https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html\n\n#‏الأمن_السيبراني #‏حماية_البيانات #‏تهديدات_سيبرانية #‏تقنية\n\n— سلطان عايد، مدرّب أمن سيبراني"
   }
 ]
